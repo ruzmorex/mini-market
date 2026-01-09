@@ -9,7 +9,6 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// Static fayllarni serve qilish
 app.use(express.static(path.join(__dirname)));
 
 const pool = mysql.createPool({
